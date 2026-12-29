@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Türk İşaret Dili oynatıcısı</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <svg class="logo" aria-hidden="true" viewBox="0 0 36 36">
+          <g transform="rotate(-18 18 18)" stroke-width="2">
+            <path d="M11 18V10a1.8 1.8 0 0 1 3.6 0v5-8.2a1.8 1.8 0 0 1 3.6 0V15 8a1.8 1.8 0 1 1 3.6 0v8-5a1.8 1.8 0 1 1 3.6 0v10a8 8 0 0 1-14.5 4.7l-5-7a2 2 0 0 1 3.2-2.4L11 19"/>
+            <path d="M6 11a8 8 0 0 1 3-6m19 21a9 9 0 0 0 1.6-5"/>
+          </g>
+        </svg>
+        <h1>TİD Oynatıcı</h1>
+        <div id="avatars" role="group" aria-label="Avatar seçimi">
+          <button type="button" value="emre" aria-pressed="true" disabled>
+            <img src="./avatar-tasarim/emre.png" alt="" />Emre
+          </button>
+          <button type="button" value="zeynep" aria-pressed="false" disabled>
+            <img src="./avatar-tasarim/zeynep.png" alt="" />Zeynep
+          </button>
+          <button type="button" value="classic" aria-pressed="false" disabled>
+            <svg aria-hidden="true" viewBox="0 0 32 32" fill="currentColor">
+              <circle cx="16" cy="12" r="6" /><path d="M5 30a11 10 0 0 1 22 0" />
+            </svg>Klasik
+          </button>
+        </div>
+      </header>
+      <section class="viewer" aria-label="İşaret oynatıcı">
+        <div id="player">
+          <div class="stage">
+            <canvas aria-label="Üç boyutlu avatar"></canvas>
+            <div class="stage-tools">
+              <div class="camera-presets" role="group" aria-label="Kamera açısı">
+                <button type="button" value="front" aria-pressed="true" title="Önden görünüm ve kamerayı sıfırla">Ön</button>
+                <button type="button" value="quarter" aria-pressed="false" title="Çapraz görünüm">Çapraz</button>
+                <button type="button" value="right" aria-pressed="false" title="Sağ yandan görünüm">Sağ</button>
+                <button type="button" value="left" aria-pressed="false" title="Sol yandan görünüm">Sol</button>
+              </div>
+              <fieldset class="backdrops" aria-label="Sahne rengi">
+                <input type="radio" name="backdrop" value="lavender" aria-label="Lavanta" title="Lavanta" checked />
+                <input type="radio" name="backdrop" value="mint" aria-label="Nane" title="Nane" />
+                <input type="radio" name="backdrop" value="slate" aria-label="Gece" title="Gece" />
+              </fieldset>
+            </div>
+            <div id="notice">
+              <strong role="status">Avatar yükleniyor…</strong>
+              <div id="recovery" hidden>
+                <p>Başka bir avatar seçin veya yüklemeyi yeniden deneyin.</p>
+                <button type="button">Yeniden dene</button>
+              </div>
+            </div>
+          </div>
+          <div class="controls">
+            <p id="current-sign" role="status" hidden></p>
+            <div id="playback" hidden>
+              <button type="button" aria-label="Oynat" title="Oynat">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path class="play" d="M7 5.5a1 1 0 0 1 1.5-.87l11 6.5a1 1 0 0 1 0 1.74l-11 6.5A1 1 0 0 1 7 18.5Z"/>
+                  <path class="pause" d="M8.5 5.5v13m7-13v13"/>
+                  <path class="repeat" d="M3 11a9 9 0 1 1 2 6m-2-6V5m0 6h6"/>
+                </svg>
+              </button>
+              <input type="range" id="scrubber" aria-label="Zaman çubuğu" min="0" max="1000" step="1" value="0" />
+              <span></span>
+              <select id="speed" aria-label="Oynatma hızı" title="Oynatma hızı">
+                <option value="0.25">0,25×</option>
+                <option value="0.5">0,5×</option>
+                <option value="1" selected>1×</option>
+                <option value="1.5">1,5×</option>
+              </select>
+              <button type="button" id="loop" aria-label="Döngü" title="Döngüde oynat" aria-pressed="false">
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                  <path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+                </svg>
+              </button>
+            </div>
+            <button type="button" id="expand" aria-label="Tam ekran" title="Tam ekran">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+                <path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+              </svg>
+            </button>
+          </div>
+          <p id="warnings" role="status" hidden></p>
+          <p id="text-warnings" role="status" hidden></p>
+        </div>
+      </section>
+      <section class="tools" aria-label="Sözlük ve metin">
+        <div class="word-heading">
+          <h2>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>
+            <label for="search">Sözlük</label>
+          </h2>
+          <div id="pages" hidden>
+            <span></span>
+            <button type="button" aria-label="Önceki kelimeler">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></svg>
+            </button>
+            <button type="button" aria-label="Sonraki kelimeler">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="search">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+          <input type="search" id="search" placeholder="Kelime ara" aria-label="Kelime ara" aria-controls="words"
+            autocomplete="off" autocapitalize="off" spellcheck="false" />
+        </div>
+        <p id="no-results" role="status" hidden></p>
+        <fieldset id="words" aria-label="Kelime seçimi" disabled></fieldset>
+        <button type="button" id="play-all" disabled>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M3 5h15M3 11h9M3 17h6"/><path d="m15 11 7 5-7 5z" fill="currentColor"/>
+          </svg>
+          <span>5 kelimeyi oynat</span>
+        </button>
+        <details>
+          <summary>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M8 16l4-1L22 5l-3-3L9 12z"/></svg>
+            Kendi sıranı oluştur
+          </summary>
+          <form id="text-playback">
+            <label for="text">Kelimeleri boşlukla ayır.</label>
+            <textarea id="text" rows="2" spellcheck="false" autocapitalize="off" autocomplete="off"
+              placeholder="Örneğin merhaba sen" required></textarea>
+            <button type="submit" disabled>Metni oynat</button>
+          </form>
+        </details>
+      </section>
+      <p class="pilot-note">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg>
+        İlk beş işaret MEB sözlüğünden uyarlandı. Avatar hareketleri henüz TİD kullanıcılarıyla doğrulanmadı.
+      </p>
+      <details id="developer">
+        <summary>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>
+          Geliştirici araçları
+        </summary>
+        <select id="pose" aria-label="Gösterilen örnek" hidden>
+          <option value="">Başlangıç pozu</option>
+          <option value="text" disabled hidden>Metin sırası</option>
+        </select>
+        <fieldset id="editor" aria-label="Canlı JSON editörü" disabled hidden>
+          <div id="frame-picker" class="frame-picker" role="group" aria-label="Kare seçimi" hidden></div>
+          <div class="editor-source">
+            <label for="json">İşaret JSON</label>
+            <code></code>
+            <div class="editor-actions">
+              <button type="button" id="open-json" title="Bilgisayardan JSON dosyası aç">Aç</button>
+              <input type="file" id="json-file" accept=".json,application/json" hidden />
+              <button type="button" id="download-json" title="Geçerli JSON taslağını indir">İndir</button>
+              <button type="button" id="reset-json" title="Dosyanın özgün içeriğine dön">Sıfırla</button>
+            </div>
+          </div>
+          <textarea id="json" class="json-input" rows="18" spellcheck="false" autocapitalize="off" autocorrect="off"
+            autocomplete="off" aria-describedby="json-status json-errors"></textarea>
+          <div class="editor-feedback">
+            <p id="json-status" role="status"></p>
+            <button id="error-position" type="button" title="İlk hataya git" hidden></button>
+          </div>
+          <p id="json-errors" role="alert" hidden></p>
+          <p class="draft-note">Değişiklikler yalnızca bu sayfada kalır.</p>
+        </fieldset>
+        <h2>Örnek dosyalar</h2>
+        <ul id="samples"></ul>
+      </details>
+    </main>
+  </body>
+</html>
