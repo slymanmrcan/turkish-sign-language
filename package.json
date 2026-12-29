@@ -1,0 +1,24 @@
+{
+  "name": "sign-language",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "validate": "node scripts/validate.mjs",
+    "check:rig": "node scripts/check-rig.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/three": "^0.186.0",
+    "ajv": "^8.17.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.6.1",
+    "jsonc-parser": "^3.3.1",
+    "three": "^0.186.0"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TİD oynatıcısı için işaret tanımı",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "name", "keyframes"],
+  "properties": {
+    "version": { "const": 1 },
+    "name": {
+      "description": "İşaret dosyasının .json uzantısı olmadan adı.",
+      "type": "string",
+      "minLength": 1
+    },
+    "keyframes": {
+      "description": "Oynatma sırasına göre hedef pozlar.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/keyframe" }
+    }
+  },
+  "$defs": {
+    "vector3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "type": "number" }
+    },
+    "direction": {
+      "$ref": "#/$defs/vector3",
+      "not": { "const": [0, 0, 0] }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["anchor", "offset", "point"],
+      "properties": {
+        "anchor": {
+          "description": "Avatarın üzerinde hedefin referans noktası.",
+          "enum": [
+            "hips", "chest", "neck", "chin", "mouth", "nose", "forehead", "head",
+            "leftShoulder", "rightShoulder", "leftCheek", "rightCheek"
+          ]
+        },
+        "offset": {
+          "description": "Omuz genişliği cinsinden [sağ, yukarı, ileri]. Yönler avatara göredir.",
+          "$ref": "#/$defs/vector3"
+        },
+        "point": {
+          "description": "Hedef konuma yerleşecek el noktası.",
+          "enum": [
+            "wrist", "palmCenter", "thumbTip", "indexTip", "middleTip", "ringTip", "littleTip"
+          ]
+        }
+      }
+    },
+    "hand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shape", "position", "palm", "fingers"],
+      "properties": {
+        "shape": {
+          "description": "handshapes.json içindeki shapes sözlüğünün anahtarı.",
+          "type": "string",
+          "minLength": 1
+        },
+        "position": { "$ref": "#/$defs/position" },
+        "palm": {
+          "description": "Avuç içinin baktığı yön.",
+          "$ref": "#/$defs/direction"
+        },
+        "fingers": {
+          "description": "Bilekten orta parmak köküne doğru yön. Avuç yönüne paralel olamaz.",
+          "$ref": "#/$defs/direction"
+        }
+      }
+    },
+    "keyframe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["duration", "right", "left", "face"],
+      "properties": {
+        "duration": {
+          "description": "Önceki pozdan bu poza geçiş süresi, milisaniye cinsinden.",
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "right": { "$ref": "#/$defs/hand" },
+        "left": { "$ref": "#/$defs/hand" },
+        "face": {
+          "description": "VRM ifade adı ve ağırlığı. Boş nesne nötr yüzü belirtir.",
+          "type": "object",
+          "propertyNames": { "minLength": 1 },
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}

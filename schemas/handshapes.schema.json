@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TİD oynatıcısı için el şekilleri",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "shapes"],
+  "properties": {
+    "version": { "const": 1 },
+    "shapes": {
+      "type": "object",
+      "propertyNames": { "minLength": 1 },
+      "additionalProperties": { "$ref": "#/$defs/shape" }
+    }
+  },
+  "$defs": {
+    "rotation": {
+      "description": "Normalize edilmiş başlangıç pozuna göre derece cinsinden yerel XYZ dönüşü.",
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "type": "number" }
+    },
+    "finger": {
+      "description": "Avuçtan parmak ucuna doğru sıralanmış üç eklem.",
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/rotation" }
+    },
+    "shape": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["thumb", "index", "middle", "ring", "little"],
+      "properties": {
+        "thumb": { "$ref": "#/$defs/finger" },
+        "index": { "$ref": "#/$defs/finger" },
+        "middle": { "$ref": "#/$defs/finger" },
+        "ring": { "$ref": "#/$defs/finger" },
+        "little": { "$ref": "#/$defs/finger" }
+      }
+    }
+  }
+}
