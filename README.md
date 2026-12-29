@@ -1,4 +1,9 @@
-# Türk İşaret Dili oynatıcısı
+# Türk İşaret Dili (TİD) 3B Oynatıcısı
+
+[![CI](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/ci.yml/badge.svg)](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> Browser-based 3D Turkish Sign Language (TİD) VRM avatar player, live JSON pose editor, and open sign dictionary — built with Vite, TypeScript, three.js, and `@pixiv/three-vrm` (no backend, no video files).
 
 Tarayıcıda bir avatar seçip işaretleri tek tek veya metindeki sırayla oynatabilirsiniz. İki yüz on altı kelime [MEB sözlüğünden uyarlandı](docs/SOZLUK.md), yirmi dokuz harflik [TİD parmak alfabesi](docs/SOZLUK.md#6-tİd-parmak-alfabesi-29-harf) (`harf_a`…`harf_z`) bilinmeyen kelimeleri hecelemek için eklendi. Üç sentetik kayıt hareket testleri içindir. Vite ve TypeScript ile çalışan uygulama backend ve video kullanmaz.
 
@@ -6,6 +11,7 @@ Tarayıcıda bir avatar seçip işaretleri tek tek veya metindeki sırayla oynat
 
 | Amaç | İlk dosya |
 | --- | --- |
+| Projeye katkı sağlamak ve PR açmak | [Katkı rehberi (CONTRIBUTING.md)](CONTRIBUTING.md) |
 | Yeni bir ajan oturumu başlatmak | [AGENTS.md](AGENTS.md) |
 | Sözlük kayıtlarını, üretim akışını ve sıradaki partileri görmek | [Sözlük kayıt defteri](docs/SOZLUK.md) |
 | Gemini ile yeni kelime hazırlamak | [Kopyalanabilir prompt](docs/GEMINI.md) · [Dosyayı ekleme](SIGNS.md#yeni-kelimeyi-görünür-yapma) |
@@ -177,4 +183,17 @@ Servisi durdurmak için `docker compose down` çalıştırın.
 ```
 
 İki elin temas hedefini incelemek için [test_temas.json](public/signs/test_temas.json) dosyasının ikinci karesindeki `right.position` ile `left.position` alanlarını karşılaştırın. İki işaret parmağı aynı noktayı hedefler.
+
+## Katkıda bulunma ve yol haritası
+
+Yeni kelime eklemek, mevcut işaretleri düzeltmek, TİD anlaşılabilirliğini doğrulamak veya motoru iyileştirmek için [CONTRIBUTING.md](CONTRIBUTING.md) rehberine göz atın.
+
+- **Mevcut sürüm (`v0.1`):** 216 kelime + 29 harflik parmak alfabesi, 51 ortak el şekli, 3 VRM avatar, canlı JSON editörü ve otomatik 3-VRM kalite denetimi.
+- **Sonraki hedefler:** Mevcut `taslak` kayıtların TİD kullanıcılarıyla doğrulanması (`tid-onaylı`), günlük temel sözlüğün **500 kelimeye** çıkarılması ve ardından **1.000+ kelime** kapsamı.
+
+## Lisans ve üçüncü parti varlıklar
+
+- Kaynak kodları ve V1 işaret poz tanımları [MIT Lisansı](LICENSE) ile yayımlanır.
+- Depodaki VRM avatar modellerinin (CC0) ve dil referans kaynaklarının ayrıntıları için [NOTICE.md](NOTICE.md) dosyasına bakın.
+- Güvenlik bildirimi için [SECURITY.md](SECURITY.md) dosyasını inceleyin.
 

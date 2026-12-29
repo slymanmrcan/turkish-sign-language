@@ -1,7 +1,28 @@
 {
-  "name": "sign-language",
+  "name": "turkish-sign-language",
+  "version": "0.1.0",
+  "description": "Browser-based 3D Turkish Sign Language (TİD) VRM avatar player, live JSON pose editor, and open sign dictionary",
   "private": true,
   "type": "module",
+  "license": "MIT",
+  "author": "Süleyman Mercan",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/slymanmrcan/turkish-sign-language.git"
+  },
+  "homepage": "https://github.com/slymanmrcan/turkish-sign-language#readme",
+  "bugs": {
+    "url": "https://github.com/slymanmrcan/turkish-sign-language/issues"
+  },
+  "keywords": [
+    "turkish-sign-language",
+    "tid",
+    "sign-language",
+    "vrm",
+    "threejs",
+    "accessibility",
+    "3d-avatar"
+  ],
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
