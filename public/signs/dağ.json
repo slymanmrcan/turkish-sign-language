@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "dağ",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            -0.02,
+            0.64
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.003,
+          -0.84,
+          -0.542
+        ],
+        "fingers": [
+          -0.072,
+          -0.54,
+          0.838
+        ]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.14,
+            0.64
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0,
+          -1,
+          0
+        ],
+        "fingers": [
+          0.85,
+          0,
+          0.52
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.24,
+            0.64
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.053,
+          -0.956,
+          -0.289
+        ],
+        "fingers": [
+          -0.296,
+          -0.261,
+          0.919
+        ]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.14,
+            0.64
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0,
+          -1,
+          0
+        ],
+        "fingers": [
+          0.85,
+          0,
+          0.52
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.24,
+            0.64
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.053,
+          -0.956,
+          -0.289
+        ],
+        "fingers": [
+          -0.296,
+          -0.261,
+          0.919
+        ]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.14,
+            0.64
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0,
+          -1,
+          0
+        ],
+        "fingers": [
+          0.85,
+          0,
+          0.52
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

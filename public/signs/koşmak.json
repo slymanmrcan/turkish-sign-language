@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "koşmak",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "yumruk_sag",
+        "position": { "anchor": "chest", "offset": [0.56, -0.10, 0.68], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0.30, 0.95]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": { "anchor": "chest", "offset": [-0.56, -0.26, 0.34], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, -0.15, 0.99]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "yumruk_sag",
+        "position": { "anchor": "chest", "offset": [0.56, -0.26, 0.34], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, -0.15, 0.99]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": { "anchor": "chest", "offset": [-0.56, -0.10, 0.68], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0.30, 0.95]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "yumruk_sag",
+        "position": { "anchor": "chest", "offset": [0.56, -0.10, 0.68], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0.30, 0.95]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": { "anchor": "chest", "offset": [-0.56, -0.26, 0.34], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, -0.15, 0.99]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "yumruk_sag",
+        "position": { "anchor": "chest", "offset": [0.56, -0.26, 0.34], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, -0.15, 0.99]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": { "anchor": "chest", "offset": [-0.56, -0.10, 0.68], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0.30, 0.95]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "yumruk_sag",
+        "position": { "anchor": "chest", "offset": [0.56, -0.26, 0.34], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, -0.15, 0.99]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": { "anchor": "chest", "offset": [-0.56, -0.10, 0.68], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0.30, 0.95]
+      },
+      "face": {}
+    }
+  ]
+}

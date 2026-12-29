@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "yüzmek",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.26, -0.06, 0.56], "point": "wrist" },
+        "palm": [-0.35, -0.94, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.26, -0.06, 0.56], "point": "wrist" },
+        "palm": [0.35, -0.94, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.30, -0.04, 0.88], "point": "wrist" },
+        "palm": [0.52, -0.85, 0],
+        "fingers": [0.25, 0, 0.97]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.30, -0.04, 0.88], "point": "wrist" },
+        "palm": [-0.52, -0.85, 0],
+        "fingers": [-0.25, 0, 0.97]
+      },
+      "face": {}
+    },
+    {
+      "duration": 320,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.68, -0.10, 0.62], "point": "wrist" },
+        "palm": [0.71, -0.45, -0.54],
+        "fingers": [0.65, 0, 0.76]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.68, -0.10, 0.62], "point": "wrist" },
+        "palm": [-0.71, -0.45, -0.54],
+        "fingers": [-0.65, 0, 0.76]
+      },
+      "face": {}
+    },
+    {
+      "duration": 320,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.26, -0.06, 0.56], "point": "wrist" },
+        "palm": [-0.35, -0.94, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.26, -0.06, 0.56], "point": "wrist" },
+        "palm": [0.35, -0.94, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

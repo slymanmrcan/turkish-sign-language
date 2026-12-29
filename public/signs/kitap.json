@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "kitap",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.32, 0.16, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [-0.94, 0.34, 0]
+      },
+      "left": {
+        "shape": "isaret_kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.32, 0.06, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [0.94, -0.34, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.32, 0.06, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [-0.94, -0.34, 0]
+      },
+      "left": {
+        "shape": "isaret_kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.32, 0.16, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [0.94, 0.34, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.32, 0.16, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [-0.94, 0.34, 0]
+      },
+      "left": {
+        "shape": "isaret_kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.32, 0.06, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [0.94, -0.34, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.32, 0.06, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [-0.94, -0.34, 0]
+      },
+      "left": {
+        "shape": "isaret_kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.32, 0.16, 0.70], "point": "wrist" },
+        "palm": [0, 0, -1],
+        "fingers": [0.94, 0.34, 0]
+      },
+      "face": {}
+    }
+  ]
+}

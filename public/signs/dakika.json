@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "dakika",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "f_el_sag",
+        "position": { "anchor": "chest", "offset": [0.10, 0.24, 0.72], "point": "indexTip" },
+        "palm": [0, -0.82, -0.57],
+        "fingers": [-0.65, -0.44, 0.62]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, 0.06, 0.72], "point": "wrist" },
+        "palm": [0, 0.85, -0.52],
+        "fingers": [0.85, 0, 0.52]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "f_el_sag",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.12, 0.72], "point": "indexTip" },
+        "palm": [0, -0.82, -0.57],
+        "fingers": [-0.65, -0.44, 0.62]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, 0.06, 0.72], "point": "wrist" },
+        "palm": [0, 0.85, -0.52],
+        "fingers": [0.85, 0, 0.52]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "f_el_sag",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.12, 0.72], "point": "indexTip" },
+        "palm": [0, -0.82, -0.57],
+        "fingers": [-0.65, -0.44, 0.62]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, 0.06, 0.72], "point": "wrist" },
+        "palm": [0, 0.85, -0.52],
+        "fingers": [0.85, 0, 0.52]
+      },
+      "face": {}
+    }
+  ]
+}

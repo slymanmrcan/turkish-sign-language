@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "name": "portakal",
+  "keyframes": [
+    {
+      "duration": 380,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.1,
+            0.69
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          -0.3,
+          -0.85,
+          -0.43
+        ],
+        "fingers": [
+          -0.85,
+          0.15,
+          0.5
+        ]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.08,
+            -0.08,
+            0.69
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.65,
+          0.45,
+          -0.61
+        ],
+        "fingers": [
+          0.55,
+          0.3,
+          0.78
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0,
+            0.04,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          -0.3,
+          -0.85,
+          -0.43
+        ],
+        "fingers": [
+          -0.85,
+          0.15,
+          0.5
+        ]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.08,
+            -0.08,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.65,
+          0.45,
+          -0.61
+        ],
+        "fingers": [
+          0.55,
+          0.3,
+          0.78
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.1,
+            0.69
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          -0.3,
+          -0.85,
+          -0.43
+        ],
+        "fingers": [
+          -0.85,
+          0.15,
+          0.5
+        ]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.08,
+            -0.08,
+            0.69
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.65,
+          0.45,
+          -0.61
+        ],
+        "fingers": [
+          0.55,
+          0.3,
+          0.78
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0,
+            0.04,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          -0.3,
+          -0.85,
+          -0.43
+        ],
+        "fingers": [
+          -0.85,
+          0.15,
+          0.5
+        ]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.08,
+            -0.08,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.65,
+          0.45,
+          -0.61
+        ],
+        "fingers": [
+          0.55,
+          0.3,
+          0.78
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0,
+            0.04,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          -0.3,
+          -0.85,
+          -0.43
+        ],
+        "fingers": [
+          -0.85,
+          0.15,
+          0.5
+        ]
+      },
+      "left": {
+        "shape": "yumruk_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.08,
+            -0.08,
+            0.66
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.65,
+          0.45,
+          -0.61
+        ],
+        "fingers": [
+          0.55,
+          0.3,
+          0.78
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

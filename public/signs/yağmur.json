@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "yağmur",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.46, 0.30, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.46, 0.30, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.46, 0.10, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.46, 0.10, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.46, 0.16, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.46, 0.16, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": { "anchor": "chest", "offset": [0.46, -0.06, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": { "anchor": "chest", "offset": [-0.46, -0.06, 0.62], "point": "wrist" },
+        "palm": [0, -0.78, -0.62],
+        "fingers": [0, -0.62, 0.78]
+      },
+      "face": {}
+    }
+  ]
+}

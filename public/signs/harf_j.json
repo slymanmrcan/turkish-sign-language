@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "name": "harf_j",
+  "keyframes": [
+    {
+      "duration": 320,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0,
+            0.2,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "l_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.22,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0,
+            0,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "l_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.22,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 200,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.16,
+            0.06,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "l_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.22,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.16,
+            0.06,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "l_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.22,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

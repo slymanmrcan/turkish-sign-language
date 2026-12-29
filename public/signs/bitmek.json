@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "bitmek",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [-0.06, 0.14, 0.78], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [-0.88, 0, 0.47]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [0.06, 0.0, 0.72], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [0.88, 0, 0.47]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.64, 0.12, 0.74], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.64, 0.02, 0.74], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.64, 0.12, 0.74], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.64, 0.02, 0.74], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "dokuz",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.4,
+            0.26,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0,
+          0,
+          -1
+        ],
+        "fingers": [
+          0,
+          1,
+          0
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 320,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.4,
+            0.28,
+            0.8
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0,
+          -0.219,
+          -0.976
+        ],
+        "fingers": [
+          0,
+          0.976,
+          -0.219
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 400,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.4,
+            0.28,
+            0.8
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0,
+          -0.219,
+          -0.976
+        ],
+        "fingers": [
+          0,
+          0.976,
+          -0.219
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

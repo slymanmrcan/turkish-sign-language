@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "masa",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.08, 0.08, 0.78], "point": "middleTip" },
+        "palm": [0, -1, 0],
+        "fingers": [-1, 0, 0]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.08, 0.08, 0.78], "point": "middleTip" },
+        "palm": [0, -1, 0],
+        "fingers": [1, 0, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.58, 0.08, 0.78], "point": "middleTip" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.58, 0.08, 0.78], "point": "middleTip" },
+        "palm": [0, -1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.58, -0.32, 0.78], "point": "middleTip" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.58, -0.32, 0.78], "point": "middleTip" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

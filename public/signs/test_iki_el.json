@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "test_iki_el",
+  "keyframes": [
+    {
+      "duration": 450,
+      "right": {
+        "shape": "test_open",
+        "position": { "anchor": "chest", "offset": [0.45, -0.25, 0.7], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "test_flex",
+        "position": { "anchor": "leftShoulder", "offset": [0, 0, 0.7], "point": "palmCenter" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 900,
+      "right": {
+        "shape": "test_flex_right",
+        "position": { "anchor": "rightShoulder", "offset": [0, 0, 0.7], "point": "palmCenter" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "test_open",
+        "position": { "anchor": "chest", "offset": [-0.45, -0.25, 0.7], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

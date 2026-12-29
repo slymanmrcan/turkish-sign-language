@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "hastane",
+  "keyframes": [
+    {
+      "duration": 380,
+      "right": {
+        "shape": "f_el_sag",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.14, 0.66], "point": "indexTip" },
+        "palm": [-0.30, -0.80, -0.52],
+        "fingers": [-0.88, 0.45, -0.15]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.06, -0.22, 0.62], "point": "wrist" },
+        "palm": [0, -0.35, -0.94],
+        "fingers": [0.98, 0.18, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 200,
+      "right": {
+        "shape": "f_el_sag",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.14, 0.66], "point": "indexTip" },
+        "palm": [-0.30, -0.80, -0.52],
+        "fingers": [-0.88, 0.45, -0.15]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.06, -0.22, 0.62], "point": "wrist" },
+        "palm": [0, -0.35, -0.94],
+        "fingers": [0.98, 0.18, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "c_el_sag",
+        "position": { "anchor": "chest", "offset": [0.34, 0.06, 0.72], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": { "anchor": "chest", "offset": [-0.34, 0.06, 0.72], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 300,
+      "right": {
+        "shape": "c_el_sag",
+        "position": { "anchor": "chest", "offset": [0.34, -0.30, 0.72], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": { "anchor": "chest", "offset": [-0.34, -0.30, 0.72], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "c_el_sag",
+        "position": { "anchor": "chest", "offset": [0.34, -0.30, 0.72], "point": "wrist" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": { "anchor": "chest", "offset": [-0.34, -0.30, 0.72], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

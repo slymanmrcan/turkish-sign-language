@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "name": "çay",
+  "keyframes": [
+    {
+      "duration": 380,
+      "right": {
+        "shape": "f_el_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.1,
+            0.16,
+            0.66
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -0.92,
+          0.389,
+          -0.048
+        ],
+        "fingers": [
+          -0.372,
+          -0.83,
+          0.415
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.06,
+            0.68
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.95,
+          0,
+          -0.31
+        ],
+        "fingers": [
+          0.31,
+          0,
+          0.95
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "f_el_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.16,
+            0.16,
+            0.72
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -0.926,
+          0.374,
+          -0.044
+        ],
+        "fingers": [
+          -0.356,
+          -0.831,
+          0.427
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.06,
+            0.68
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.95,
+          0,
+          -0.31
+        ],
+        "fingers": [
+          0.31,
+          0,
+          0.95
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "f_el_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.1,
+            0.16,
+            0.78
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -0.921,
+          0.386,
+          -0.047
+        ],
+        "fingers": [
+          -0.369,
+          -0.83,
+          0.419
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.06,
+            0.68
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.95,
+          0,
+          -0.31
+        ],
+        "fingers": [
+          0.31,
+          0,
+          0.95
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "f_el_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.16,
+            0.72
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -0.915,
+          0.4,
+          -0.052
+        ],
+        "fingers": [
+          -0.386,
+          -0.828,
+          0.407
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.06,
+            0.68
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.95,
+          0,
+          -0.31
+        ],
+        "fingers": [
+          0.31,
+          0,
+          0.95
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "f_el_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.1,
+            0.16,
+            0.66
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -0.92,
+          0.389,
+          -0.048
+        ],
+        "fingers": [
+          -0.372,
+          -0.83,
+          0.415
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            -0.06,
+            0.68
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0.95,
+          0,
+          -0.31
+        ],
+        "fingers": [
+          0.31,
+          0,
+          0.95
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

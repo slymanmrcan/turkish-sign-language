@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "name": "harf_ı",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.22,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.22,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "kapı",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.19, 0.16, 0.78], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.19, 0.16, 0.62], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.19, 0.16, 0.62], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.19, 0.16, 0.78], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.19, 0.16, 0.78], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.19, 0.16, 0.62], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.19, 0.16, 0.62], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.19, 0.16, 0.78], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    }
+  ]
+}

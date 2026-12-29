@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "muz",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.14,
+            0.66
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.111,
+          -0.313,
+          -0.943
+        ],
+        "fingers": [
+          -0.436,
+          0.868,
+          -0.237
+        ]
+      },
+      "left": {
+        "shape": "uclar_bitisik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.08,
+            0.66
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          0.71,
+          0.062,
+          -0.701
+        ],
+        "fingers": [
+          0.103,
+          0.976,
+          0.19
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.22,
+            -0.1,
+            0.72
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.186,
+          -0.932,
+          -0.31
+        ],
+        "fingers": [
+          0.35,
+          -0.358,
+          0.866
+        ]
+      },
+      "left": {
+        "shape": "uclar_bitisik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.08,
+            0.66
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          0.71,
+          0.062,
+          -0.701
+        ],
+        "fingers": [
+          0.103,
+          0.976,
+          0.19
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.22,
+            -0.1,
+            0.72
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          -0.186,
+          -0.932,
+          -0.31
+        ],
+        "fingers": [
+          0.35,
+          -0.358,
+          0.866
+        ]
+      },
+      "left": {
+        "shape": "uclar_bitisik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.08,
+            0.66
+          ],
+          "point": "middleTip"
+        },
+        "palm": [
+          0.71,
+          0.062,
+          -0.701
+        ],
+        "fingers": [
+          0.103,
+          0.976,
+          0.19
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

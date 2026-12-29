@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "arkadaş",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.06, -0.02, 0.72], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [-0.94, 0, 0.34]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.22, 0.72], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.94, 0, 0.34]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.04, -0.18, 0.72], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [-0.94, 0, 0.34]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.22, 0.72], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.94, 0, 0.34]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.06, -0.02, 0.72], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [-0.94, 0, 0.34]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.22, 0.72], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.94, 0, 0.34]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "duz_sag",
+        "position": { "anchor": "chest", "offset": [0.04, -0.18, 0.72], "point": "palmCenter" },
+        "palm": [0, -1, 0],
+        "fingers": [-0.94, 0, 0.34]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.22, 0.72], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.94, 0, 0.34]
+      },
+      "face": {}
+    }
+  ]
+}

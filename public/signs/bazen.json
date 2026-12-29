@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "bazen",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "iki_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.38, 0.26, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "iki_bitisik_sol",
+        "position": { "anchor": "chest", "offset": [-0.38, 0.0, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "iki_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.38, 0.0, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "iki_bitisik_sol",
+        "position": { "anchor": "chest", "offset": [-0.38, 0.26, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "iki_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.38, 0.26, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "iki_bitisik_sol",
+        "position": { "anchor": "chest", "offset": [-0.38, 0.0, 0.74], "point": "wrist" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "face": {}
+    }
+  ]
+}

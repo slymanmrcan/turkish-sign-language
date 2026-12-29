@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "tavuk",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.08, 0.66], "point": "indexTip" },
+        "palm": [0, -0.71, -0.71],
+        "fingers": [-0.85, -0.37, 0.37]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.12, 0.66], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.60, 0, 0.80]
+      },
+      "face": {}
+    },
+    {
+      "duration": 200,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.06, 0.66], "point": "indexTip" },
+        "palm": [0, -0.71, -0.71],
+        "fingers": [-0.85, -0.37, 0.37]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.12, 0.66], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.60, 0, 0.80]
+      },
+      "face": {}
+    },
+    {
+      "duration": 200,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.08, 0.66], "point": "indexTip" },
+        "palm": [0, -0.71, -0.71],
+        "fingers": [-0.85, -0.37, 0.37]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.12, 0.66], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.60, 0, 0.80]
+      },
+      "face": {}
+    },
+    {
+      "duration": 200,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.06, 0.66], "point": "indexTip" },
+        "palm": [0, -0.71, -0.71],
+        "fingers": [-0.85, -0.37, 0.37]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.12, 0.66], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.60, 0, 0.80]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "isaret_kivrik_sag",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.06, 0.66], "point": "indexTip" },
+        "palm": [0, -0.71, -0.71],
+        "fingers": [-0.85, -0.37, 0.37]
+      },
+      "left": {
+        "shape": "duz_sol",
+        "position": { "anchor": "chest", "offset": [-0.04, -0.12, 0.66], "point": "palmCenter" },
+        "palm": [0, 1, 0],
+        "fingers": [0.60, 0, 0.80]
+      },
+      "face": {}
+    }
+  ]
+}

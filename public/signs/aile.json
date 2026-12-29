@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "aile",
+  "keyframes": [
+    {
+      "duration": 420,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.18,
+            -0.14,
+            0.79
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.939,
+          -0.034,
+          -0.342
+        ],
+        "fingers": [
+          -0.079,
+          0.99,
+          0.116
+        ]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.18,
+            -0.14,
+            0.79
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.939,
+          -0.034,
+          -0.342
+        ],
+        "fingers": [
+          0.079,
+          0.99,
+          0.116
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 320,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            -0.14,
+            0.81
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.938,
+          -0.045,
+          -0.343
+        ],
+        "fingers": [
+          -0.088,
+          0.99,
+          0.109
+        ]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.06,
+            -0.14,
+            0.81
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.938,
+          -0.045,
+          -0.343
+        ],
+        "fingers": [
+          0.088,
+          0.99,
+          0.109
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 420,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            -0.14,
+            0.81
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.938,
+          -0.045,
+          -0.343
+        ],
+        "fingers": [
+          -0.088,
+          0.99,
+          0.109
+        ]
+      },
+      "left": {
+        "shape": "kivrik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.06,
+            -0.14,
+            0.81
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.938,
+          -0.045,
+          -0.343
+        ],
+        "fingers": [
+          0.088,
+          0.99,
+          0.109
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

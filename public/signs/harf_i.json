@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "name": "harf_i",
+  "keyframes": [
+    {
+      "duration": 340,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.18,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "left": {
+        "shape": "o_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.28,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0.35,
+          -0.45,
+          0.82
+        ],
+        "fingers": [
+          0.88,
+          -0.18,
+          -0.44
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.18,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.34,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0.35,
+          -0.45,
+          0.82
+        ],
+        "fingers": [
+          0.88,
+          -0.18,
+          -0.44
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 300,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.06,
+            0.18,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.38,
+          -0.92
+        ],
+        "fingers": [
+          0,
+          0.92,
+          0.38
+        ]
+      },
+      "left": {
+        "shape": "c_el_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.04,
+            0.34,
+            0.84
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0.35,
+          -0.45,
+          0.82
+        ],
+        "fingers": [
+          0.88,
+          -0.18,
+          -0.44
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

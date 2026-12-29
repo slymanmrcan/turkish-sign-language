@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "güzel",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.44, 0.12, 0.78], "point": "palmCenter" },
+        "palm": [-0.9, 0, 0.44],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": { "anchor": "hips", "offset": [-0.65, -0.15, 0.26], "point": "wrist" },
+        "palm": [1, 0, -0.15],
+        "fingers": [0, -1, 0.2]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.44, 0.36, 0.8], "point": "palmCenter" },
+        "palm": [-0.9, 0, 0.44],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": { "anchor": "hips", "offset": [-0.65, -0.15, 0.26], "point": "wrist" },
+        "palm": [1, 0, -0.15],
+        "fingers": [0, -1, 0.2]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.44, 0.12, 0.78], "point": "palmCenter" },
+        "palm": [-0.9, 0, 0.44],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": { "anchor": "hips", "offset": [-0.65, -0.15, 0.26], "point": "wrist" },
+        "palm": [1, 0, -0.15],
+        "fingers": [0, -1, 0.2]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "uclar_bitisik_sag",
+        "position": { "anchor": "chest", "offset": [0.44, 0.34, 0.8], "point": "palmCenter" },
+        "palm": [-0.9, 0, 0.44],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": { "anchor": "hips", "offset": [-0.65, -0.15, 0.26], "point": "wrist" },
+        "palm": [1, 0, -0.15],
+        "fingers": [0, -1, 0.2]
+      },
+      "face": {}
+    }
+  ]
+}

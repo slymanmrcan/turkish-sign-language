@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "name": "harf_k",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "iki_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.02,
+            0.2,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "iki_bitisik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.02,
+            0.14,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "iki_bitisik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.02,
+            0.2,
+            0.8
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          -0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "left": {
+        "shape": "iki_bitisik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.02,
+            0.14,
+            0.82
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.3,
+          -0.95
+        ],
+        "fingers": [
+          0.71,
+          0.67,
+          0.21
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

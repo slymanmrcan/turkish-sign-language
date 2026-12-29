@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "name": "ağaç",
+  "keyframes": [
+    {
+      "duration": 380,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "left": {
+        "shape": "acik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          -0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 340,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.64,
+            0.3,
+            0.56
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.85,
+          0,
+          0.52
+        ],
+        "fingers": [
+          0.22,
+          0.97,
+          0.08
+        ]
+      },
+      "left": {
+        "shape": "acik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.64,
+            0.3,
+            0.56
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.85,
+          0,
+          0.52
+        ],
+        "fingers": [
+          -0.22,
+          0.97,
+          0.08
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 320,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "left": {
+        "shape": "acik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          -0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "acik_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          -0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "left": {
+        "shape": "acik_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.54,
+            -0.24,
+            0.62
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          0.873,
+          -0.131,
+          0.47
+        ],
+        "fingers": [
+          -0.042,
+          0.939,
+          0.341
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "yıldız",
+  "keyframes": [
+    {
+      "duration": 380,
+      "right": {
+        "shape": "v_sag",
+        "position": { "anchor": "chest", "offset": [0.02, 0.24, 0.72], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [-0.52, 0.85, 0]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.10, 0.64], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [0.52, 0.85, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "v_sag",
+        "position": { "anchor": "chest", "offset": [0.02, 0.14, 0.72], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [-0.52, 0.85, 0]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.10, 0.64], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [0.52, 0.85, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "v_sag",
+        "position": { "anchor": "chest", "offset": [0.02, 0.26, 0.72], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [-0.52, 0.85, 0]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.10, 0.64], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [0.52, 0.85, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "v_sag",
+        "position": { "anchor": "chest", "offset": [0.02, 0.14, 0.72], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [-0.52, 0.85, 0]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.10, 0.64], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [0.52, 0.85, 0]
+      },
+      "face": {}
+    },
+    {
+      "duration": 220,
+      "right": {
+        "shape": "v_sag",
+        "position": { "anchor": "chest", "offset": [0.02, 0.14, 0.72], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [-0.52, 0.85, 0]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": { "anchor": "chest", "offset": [-0.02, 0.10, 0.64], "point": "indexTip" },
+        "palm": [0, 0, 1],
+        "fingers": [0.52, 0.85, 0]
+      },
+      "face": {}
+    }
+  ]
+}

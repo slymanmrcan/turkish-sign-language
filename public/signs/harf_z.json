@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "name": "harf_z",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.08,
+            0.79
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.18,
+          -0.98
+        ],
+        "fingers": [
+          -0.98,
+          0.18,
+          0.03
+        ]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.1,
+            0.16,
+            0.78
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.18,
+          -0.98
+        ],
+        "fingers": [
+          0.98,
+          0.18,
+          0.03
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 360,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.04,
+            0.08,
+            0.79
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.18,
+          -0.98
+        ],
+        "fingers": [
+          -0.98,
+          0.18,
+          0.03
+        ]
+      },
+      "left": {
+        "shape": "v_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.1,
+            0.16,
+            0.78
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          0,
+          0.18,
+          -0.98
+        ],
+        "fingers": [
+          0.98,
+          0.18,
+          0.03
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "name": "meyve",
+  "keyframes": [
+    {
+      "duration": 360,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "mouth",
+          "offset": [
+            0.1,
+            -0.18,
+            0.42
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0,
+          0,
+          -1
+        ],
+        "fingers": [
+          0,
+          1,
+          0
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "kivrik_sag",
+        "position": {
+          "anchor": "mouth",
+          "offset": [
+            0.1,
+            0.02,
+            0.4
+          ],
+          "point": "palmCenter"
+        },
+        "palm": [
+          0,
+          0,
+          -1
+        ],
+        "fingers": [
+          0,
+          1,
+          0
+        ]
+      },
+      "left": {
+        "shape": "rahat_sol",
+        "position": {
+          "anchor": "hips",
+          "offset": [
+            -0.65,
+            -0.15,
+            0.26
+          ],
+          "point": "wrist"
+        },
+        "palm": [
+          1,
+          0,
+          -0.15
+        ],
+        "fingers": [
+          0,
+          -1,
+          0.2
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 300,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.24,
+            0.06,
+            0.91
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "left": {
+        "shape": "isaret_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.24,
+            0.06,
+            0.98
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 280,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.24,
+            0.06,
+            1
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "left": {
+        "shape": "isaret_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.24,
+            0.06,
+            0.91
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "face": {}
+    },
+    {
+      "duration": 260,
+      "right": {
+        "shape": "isaret_sag",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            0.24,
+            0.06,
+            1
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          -1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "left": {
+        "shape": "isaret_sol",
+        "position": {
+          "anchor": "chest",
+          "offset": [
+            -0.24,
+            0.06,
+            0.91
+          ],
+          "point": "indexTip"
+        },
+        "palm": [
+          1,
+          0,
+          0
+        ],
+        "fingers": [
+          0,
+          0.2,
+          0.98
+        ]
+      },
+      "face": {}
+    }
+  ]
+}

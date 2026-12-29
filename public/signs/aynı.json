@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "name": "aynı",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "bas_serce_sag",
+        "position": { "anchor": "chest", "offset": [0.36, 0.08, 0.68], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "left": {
+        "shape": "bas_serce_sol",
+        "position": { "anchor": "chest", "offset": [-0.36, 0.08, 0.68], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "bas_serce_sag",
+        "position": { "anchor": "chest", "offset": [0.36, 0.08, 0.98], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "left": {
+        "shape": "bas_serce_sol",
+        "position": { "anchor": "chest", "offset": [-0.36, 0.08, 0.98], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "bas_serce_sag",
+        "position": { "anchor": "chest", "offset": [0.36, 0.08, 0.68], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "left": {
+        "shape": "bas_serce_sol",
+        "position": { "anchor": "chest", "offset": [-0.36, 0.08, 0.68], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "face": {}
+    },
+    {
+      "duration": 240,
+      "right": {
+        "shape": "bas_serce_sag",
+        "position": { "anchor": "chest", "offset": [0.36, 0.08, 0.98], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "left": {
+        "shape": "bas_serce_sol",
+        "position": { "anchor": "chest", "offset": [-0.36, 0.08, 0.98], "point": "wrist" },
+        "palm": [0, -0.96, 0.28],
+        "fingers": [0, 0.28, 0.96]
+      },
+      "face": {}
+    }
+  ]
+}

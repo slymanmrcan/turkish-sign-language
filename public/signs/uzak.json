@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "uzak",
+  "keyframes": [
+    {
+      "duration": 440,
+      "right": {
+        "shape": "basparmak_sag",
+        "position": { "anchor": "chest", "offset": [0.10, 0.28, 0.78], "point": "palmCenter" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "basparmak_sol",
+        "position": { "anchor": "chest", "offset": [-0.10, 0.28, 0.68], "point": "palmCenter" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 500,
+      "right": {
+        "shape": "basparmak_sag",
+        "position": { "anchor": "chest", "offset": [0.14, 0.32, 1.32], "point": "palmCenter" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "basparmak_sol",
+        "position": { "anchor": "chest", "offset": [-0.14, 0.26, 0.56], "point": "palmCenter" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 380,
+      "right": {
+        "shape": "basparmak_sag",
+        "position": { "anchor": "chest", "offset": [0.14, 0.32, 1.32], "point": "palmCenter" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "left": {
+        "shape": "basparmak_sol",
+        "position": { "anchor": "chest", "offset": [-0.14, 0.26, 0.56], "point": "palmCenter" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    }
+  ]
+}

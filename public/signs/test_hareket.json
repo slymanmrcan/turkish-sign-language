@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "test_hareket",
+  "keyframes": [
+    {
+      "duration": 400,
+      "right": {
+        "shape": "test_open",
+        "position": { "anchor": "chest", "offset": [0.45, 0, 0.65], "point": "palmCenter" },
+        "palm": [0, 0, 1],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "test_open",
+        "position": { "anchor": "chest", "offset": [-0.5, -0.45, 0.6], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": {}
+    },
+    {
+      "duration": 800,
+      "right": {
+        "shape": "test_open",
+        "position": { "anchor": "mouth", "offset": [0.45, 0, 0.45], "point": "palmCenter" },
+        "palm": [-1, 0, 0],
+        "fingers": [0, 1, 0]
+      },
+      "left": {
+        "shape": "test_open",
+        "position": { "anchor": "chest", "offset": [-0.5, -0.45, 0.6], "point": "wrist" },
+        "palm": [1, 0, 0],
+        "fingers": [0, 0, 1]
+      },
+      "face": { "happy": 0.3 }
+    }
+  ]
+}
