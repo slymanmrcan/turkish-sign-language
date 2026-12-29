@@ -1,0 +1,42 @@
+name: İşaret / Hareket Düzeltme Bildirimi
+description: Mevcut bir kelimede veya harfte TİD kullanımına uymayan poz, el şekli ya da temas hatası bildirin
+title: "[İşaret Düzeltme]: "
+labels: ["sign-review", "bug"]
+body:
+  - type: input
+    id: sign_name
+    attributes:
+      label: Kelime veya harf adı
+      placeholder: "Örn: merhaba, harf_a, doktor"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Sorun türü
+      options:
+        - El şekli yanlış / eksik
+        - El konumu veya temas noktası yanlış
+        - Hareket yönü / tekrarı yanlış
+        - Avatar kesişmesi veya garip bilek/dirsek açısı
+        - TİD kullanımına göre farklı/daha yaygın varyant var
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Doğru hareket nasıl olmalı?
+      description: Mümkünse kaynak (MEB sayfa / tidsozluk.aile.gov.tr) veya canlı JSON editöründen aldığınız öneriyi paylaşın.
+    validations:
+      required: true
+  - type: dropdown
+    id: avatar
+    attributes:
+      label: Hangi avatarda gözlendi?
+      options:
+        - Tümü
+        - Emre
+        - Zeynep
+        - Klasik (HairSample_Male)
+    validations:
+      required: false

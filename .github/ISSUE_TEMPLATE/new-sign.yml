@@ -1,0 +1,27 @@
+name: Yeni TİD Kelimesi İsteği
+description: Sözlüğe eklenmesini istediğiniz bir TİD kelimesi veya kavramı önerin
+title: "[Kelime]: "
+labels: ["dictionary", "enhancement"]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: Kelime / İfade
+      placeholder: "Örn: günaydın, hastane, teşekkür_etmek"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Referans kaynak (isteğe bağlı)
+      description: MEB TİD Sözlüğü sayfa numarası veya tidsozluk.aile.gov.tr bağlantısı
+      placeholder: "https://tidsozluk.aile.gov.tr/..."
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anlam / varyant notları
+      description: Kelimenin birden fazla anlamı veya bölgesel varyantı varsa belirtin.
+    validations:
+      required: false

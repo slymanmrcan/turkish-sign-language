@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Katkı Rehberi (CONTRIBUTING.md)
+    url: https://github.com/slymanmrcan/turkish-sign-language/blob/main/CONTRIBUTING.md
+    about: Yeni kelime ekleme, canlı JSON editörü ve PR akışı hakkında rehber.
+  - name: Mevcut Sözlük Listesi (docs/SOZLUK.md)
+    url: https://github.com/slymanmrcan/turkish-sign-language/blob/main/docs/SOZLUK.md
+    about: Depoda bulunan tüm kelimeler, parmak alfabesi ve inceleme durumları.
