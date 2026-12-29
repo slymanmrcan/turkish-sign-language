@@ -1,8 +1,11 @@
 # Türk İşaret Dili (TİD) 3B Oynatıcısı
 
 [![CI](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/ci.yml/badge.svg)](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/ci.yml)
+[![Deploy to GitHub Pages](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/pages.yml/badge.svg)](https://github.com/slymanmrcan/turkish-sign-language/actions/workflows/pages.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+> **Canlı demo:** https://slymanmrcan.github.io/turkish-sign-language/
+>
 > Browser-based 3D Turkish Sign Language (TİD) VRM avatar player, live JSON pose editor, and open sign dictionary — built with Vite, TypeScript, three.js, and `@pixiv/three-vrm` (no backend, no video files).
 
 Tarayıcıda bir avatar seçip işaretleri tek tek veya metindeki sırayla oynatabilirsiniz. İki yüz on altı kelime [MEB sözlüğünden uyarlandı](docs/SOZLUK.md), yirmi dokuz harflik [TİD parmak alfabesi](docs/SOZLUK.md#6-tİd-parmak-alfabesi-29-harf) (`harf_a`…`harf_z`) bilinmeyen kelimeleri hecelemek için eklendi. Üç sentetik kayıt hareket testleri içindir. Vite ve TypeScript ile çalışan uygulama backend ve video kullanmaz.
