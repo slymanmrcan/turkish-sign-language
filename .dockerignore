@@ -1,0 +1,9 @@
+.git
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+**/.DS_Store
+docs
+tests
+*.md
