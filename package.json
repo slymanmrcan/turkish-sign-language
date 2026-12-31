@@ -35,7 +35,7 @@
     "@types/three": "^0.186.0",
     "ajv": "^8.17.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@pixiv/three-vrm": "^3.6.1",
